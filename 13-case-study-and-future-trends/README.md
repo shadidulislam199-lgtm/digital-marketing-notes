@@ -2,6 +2,13 @@
 
 [Back to main page](../README.md)
 
+## Quick recap
+
+- Campaign steps: research, goal, audience, channels, content, launch, measure, report.
+- Always give a reason for each channel.
+- Trends: AI, short video, social commerce, first-party data.
+- Ethics: consent, honesty, no fake reviews, no dark patterns.
+
 ## Steps of a campaign
 
 ~~~mermaid
@@ -89,6 +96,18 @@ The goal of 250 is reached. Next step: move more budget to the channel with the 
 - Short attention
 - Platform and algorithm changes
 - Keeping trust when AI content is everywhere
+
+## How to analyze a failed campaign
+
+Useful for case studies and interviews.
+
+1. **Introduce:** the brand, the campaign and its goal
+2. **Find the failure:** what went wrong and how people reacted, with evidence
+3. **Use concepts:** was the platform, message or audience wrong?
+4. **Do a SWOT** of the campaign
+5. **Recommend three changes** and say how each would have helped
+
+A controversial campaign is not always a failed one. Compare the result with the goal before you decide.
 
 ## Interview questions
 
