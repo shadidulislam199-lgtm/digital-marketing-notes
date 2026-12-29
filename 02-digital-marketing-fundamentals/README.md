@@ -206,6 +206,33 @@ Supporting actions: free Wi-Fi, student discount, quiet tables.
 
 </details>
 
+## Group work and discussion
+
+This has no single correct answer. The answer below is a sample.
+
+**Activity: Choose a brand and explain its buyer's journey, persona, AIDA and STP.**
+
+<details>
+<summary><b>Show sample answer</b></summary>
+
+Sample for an invented brand, "Deshi Bean", which sells coffee online.
+
+| Part | Answer |
+|---|---|
+| Awareness | A Reel: "Why does your home coffee taste bitter?" |
+| Consideration | A comparison of three coffee types |
+| Decision | Reviews and free delivery on the first order |
+| Persona | Tanvir, 27, works in an office, drinks two cups a day, watches YouTube |
+| Attention | Close-up video of coffee being poured |
+| Interest | "Roasted this week in Dhaka" |
+| Desire | Customer reviews and a money-back promise |
+| Action | "Order a sample pack" button |
+| Segmentation | Students, office workers, cafes |
+| Targeting | Office workers |
+| Positioning | "Fresh local coffee, ready in 2 minutes" |
+
+</details>
+
 ## Interview questions
 
 **1. What is the difference between reach and impressions?**
