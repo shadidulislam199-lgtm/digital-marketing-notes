@@ -272,6 +272,51 @@ Change "We want more Instagram followers" into a SMART objective.
 
 </details>
 
+### Problem 6: Three quick KPIs
+
+1. An ad gets 250 clicks from 5,000 impressions. Find the CTR.
+2. A campaign costs $300 and gets 600 clicks. Find the CPC.
+3. 80 people buy out of 1,600 visitors. Find the conversion rate.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| No. | Calculation | Answer |
+|---|---|---|
+| 1 | 250 / 5,000 x 100 | 5% |
+| 2 | 300 / 600 | $0.50 |
+| 3 | 80 / 1,600 x 100 | 5% |
+
+</details>
+
+### Problem 7: Read a campaign
+
+A company spent $1,000 on ads and got 3,000 visitors and 150 purchases. Each purchase brought $15 on average.
+
+1. What was the likely objective?
+2. Which KPIs would you track?
+3. Find the conversion rate and the ROI.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+**1.** Increase online sales, because the result is measured in purchases.
+
+**2.** Conversion rate, CPA and ROI. CPC is also useful.
+
+**3.**
+
+| KPI | Calculation | Answer |
+|---|---|---|
+| Conversion rate | 150 / 3,000 x 100 | 5% |
+| Revenue | 150 x 15 | $2,250 |
+| ROI | (2,250 - 1,000) / 1,000 x 100 | 125% |
+| CPA | 1,000 / 150 | $6.67 |
+
+The campaign made a profit over its ad cost, because ROI is above 0.
+
+</details>
+
 ## Interview questions
 
 **1. What is a KPI?**
