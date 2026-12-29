@@ -82,6 +82,15 @@ Presentation guides arranged by topic, each with a slide plan, a real example an
 | [Content marketing campaign](15-presentations/README.md#4-content-marketing-campaign) | Red Bull Stratos |
 | [SWOT of a real case](15-presentations/README.md#5-swot-of-a-real-case) | bKash |
 
+## Class Tests
+
+Real class test questions with marks and short sample answers.
+
+| Test | Topics |
+|---|---|
+| [Class Test 1](16-class-tests/README.md#class-test-1) | SMART, AIDA, KPI calculations |
+| [Class Test 2](16-class-tests/README.md#class-test-2) | Email, content and social media marketing |
+
 ## Author
 
 Md. Sajidul Islam
