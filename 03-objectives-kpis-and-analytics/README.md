@@ -2,6 +2,14 @@
 
 [Back to main page](../README.md)
 
+## Quick recap
+
+- Objective = where to go. KPI = how to know you are getting there.
+- CTR = clicks / impressions. CPC = cost / clicks.
+- Conversion rate = conversions / visitors. CPA = cost / conversions.
+- ROI = (revenue - cost) / cost x 100.
+- High CTR but few sales means the landing page is weak.
+
 ## SMART objectives
 
 | Letter | Meaning | Example |
@@ -149,6 +157,120 @@ A high CPC is not always bad. Google has the most expensive clicks here but the 
 | Tracking without cookie consent | Not allowed under laws such as GDPR |
 
 Other laws to know: **CCPA** (California privacy). In the US, the **FTC** requires honest ads and clear sponsorship labels.
+
+## Practice problems
+
+Try each one first. Then open the answer.
+
+### Problem 1: Five KPIs from one campaign
+
+TechNest ran a TikTok campaign: 250,000 impressions, 12,500 clicks, 400 purchases, cost 80,000 Tk, revenue 320,000 Tk. Find CTR, CPC, conversion rate, CPA and ROI.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| KPI | Calculation | Answer |
+|---|---|---|
+| CTR | 12,500 / 250,000 x 100 | 5% |
+| CPC | 80,000 / 12,500 | 6.40 Tk |
+| Conversion rate | 400 / 12,500 x 100 | 3.2% |
+| CPA | 80,000 / 400 | 200 Tk |
+| ROI | (320,000 - 80,000) / 80,000 x 100 | 300% |
+
+**Meaning:** for every 1 Tk spent, the campaign returned 4 Tk in revenue.
+
+</details>
+
+### Problem 2: Compare three platforms
+
+| Platform | Impressions | Clicks | Purchases | Cost (Tk) | Revenue (Tk) |
+|---|---|---|---|---|---|
+| Facebook | 200,000 | 8,000 | 320 | 50,000 | 160,000 |
+| Instagram | 150,000 | 9,000 | 450 | 70,000 | 240,000 |
+| Google Ads | 100,000 | 5,000 | 400 | 60,000 | 220,000 |
+
+Which platform is best, and where should an extra 30,000 Tk go?
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Platform | CTR | CPC | Conversion rate | ROI |
+|---|---|---|---|---|
+| Facebook | 4% | 6.25 Tk | 4% | 220% |
+| Instagram | 6% | 7.78 Tk | 5% | 242.86% |
+| Google Ads | 5% | 12 Tk | 8% | 266.67% |
+
+- **Awareness:** Facebook, most impressions
+- **Engagement:** Instagram, highest CTR
+- **Sales:** Google Ads, highest conversion rate
+- **Cheapest clicks:** Facebook
+
+**Extra 30,000 Tk:** Google Ads, because it has the highest ROI and conversion rate. Increase it slowly and check that ROI stays high.
+
+</details>
+
+### Problem 3: Numbers and ethics
+
+SmartFit Gym spent $4,000 on ads and got 200,000 impressions, 8,000 clicks and 400 new members worth $100 each. The ads used AI-made fitness models without saying so, and claimed "Only 5 spots left" when over 100 were free.
+
+Find the KPIs and the ethical problems.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| KPI | Calculation | Answer |
+|---|---|---|
+| CTR | 8,000 / 200,000 x 100 | 4% |
+| CPC | 4,000 / 8,000 | $0.50 |
+| Conversion rate | 400 / 8,000 x 100 | 5% |
+| ROI | (40,000 - 4,000) / 4,000 x 100 | 900% |
+
+| Ethical problem | Fix |
+|---|---|
+| Fake urgency | Show the real number of spots or a real end date |
+| Hidden AI images | Say they are AI-made, or use real members with permission |
+
+**Lesson:** strong numbers do not make a dishonest campaign acceptable. Trust can be lost, and there may be legal trouble.
+
+</details>
+
+### Problem 4: Did it reach the target?
+
+A fitness app spent $10,000. It got 200,000 impressions, 10,000 clicks, 25,000 landing-page visits from all sources, and 800 registrations. 8,500 visitors left after one page. The target was a 5% conversion rate from visits. Later, 96 of the 800 users left.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Metric | Calculation | Answer |
+|---|---|---|
+| CTR | 10,000 / 200,000 x 100 | 5% |
+| CPC | 10,000 / 10,000 | $1 |
+| Conversion rate | 800 / 25,000 x 100 | 3.2% |
+| Bounce rate | 8,500 / 25,000 x 100 | 34% |
+| Churn rate | 96 / 800 x 100 | 12% |
+
+**Target:** not reached. 5% of 25,000 is 1,250 registrations, so it was 450 short.
+
+</details>
+
+### Problem 5: Write a SMART objective
+
+Change "We want more Instagram followers" into a SMART objective.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+"Increase Instagram followers by 20% in 3 months by posting 5 times a week and running 2 paid promotions."
+
+| Letter | Where it is |
+|---|---|
+| Specific | Instagram followers |
+| Measurable | 20% |
+| Achievable | A clear plan supports it |
+| Relevant | Builds awareness |
+| Time-bound | 3 months |
+
+</details>
 
 ## Interview questions
 
