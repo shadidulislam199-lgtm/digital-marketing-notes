@@ -2,6 +2,14 @@
 
 [Back to main page](../README.md)
 
+## Quick recap
+
+- Organic = seen naturally. Paid = shown to chosen people for money.
+- CPM for awareness, CPC for traffic, CPA for sales.
+- Retargeting = ads to people who already visited.
+- First-click gives all credit to the start. Last-click gives it to the end.
+- Measure, analyze, adjust, repeat.
+
 ## Why pay on social media?
 
 Organic posts reach only part of your followers. Paid ads reach chosen people quickly and at a larger scale.
@@ -151,6 +159,49 @@ A customer sees a shop on Instagram, later reads its blog, then clicks a Google 
 | Message and CTA | "Live classes in the evening. Book a free trial." |
 | Budget | 12,000 Tk, 600 Tk per day for 20 days |
 | Expected CPA | 12,000 / 60 = 200 Tk |
+
+## Practice problems
+
+Try each one first. Then open the answer.
+
+### Problem 1: Who gets the credit?
+
+A customer first sees a product in a TikTok ad, later watches a YouTube review, and finally buys after clicking a Facebook ad.
+
+Who gets credit under first-click and last-click? Give one advantage and one limit of each.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Model | Credit | Advantage | Limit |
+|---|---|---|---|
+| First-click | TikTok (100%) | Shows what brings new people | Ignores YouTube and Facebook |
+| Last-click | Facebook (100%) | Shows what closes the sale | Ignores TikTok and YouTube |
+
+YouTube gets nothing in both models, even though the review may have convinced the buyer. A linear model would give each one third.
+
+</details>
+
+### Problem 2: Plan a small ad campaign
+
+You have 9,000 Tk to promote a weekend cake offer for a home bakery. Write the plan and the expected result.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Part | Plan |
+|---|---|
+| Audience | Women and men 22-40 within 5 km |
+| Platform | Facebook and Instagram |
+| Objective | 45 orders in 9 days |
+| Headline | "Fresh weekend cake, 15% off" |
+| CTA | "Message us to order" |
+| Budget | 1,000 Tk a day for 9 days |
+| Target CPA | 9,000 / 45 = 200 Tk |
+
+If CPA is much higher than 200 Tk after 3 days, change the picture or the audience.
+
+</details>
 
 ## Interview questions
 
