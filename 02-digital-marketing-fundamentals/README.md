@@ -2,6 +2,14 @@
 
 [Back to main page](../README.md)
 
+## Quick recap
+
+- Buyer's journey: Awareness, Consideration, Decision.
+- Persona: a profile of your ideal customer, made from real data.
+- AIDA: Attention, Interest, Desire, Action.
+- STP: divide the market, choose a group, decide how they should see you.
+- Reach = people. Impressions = total views.
+
 ## Key terms
 
 | Term | Meaning |
@@ -156,6 +164,47 @@ Choose a segment by its size, growth, competition, fit with the brand and profit
 | Segmentation | Students, office workers, families |
 | Targeting | University students |
 | Positioning | "Affordable and comfortable place to study" |
+
+## Practice problems
+
+Try each one first. Then open the answer.
+
+### Problem 1: Find the AIDA mistakes
+
+Glow Beauty, a Dhaka skincare brand, advertised a face serum on Facebook. The ad was a grey image with long tiny text and the headline "Our New Product". The landing page listed only chemical names. There were no reviews, results or offers. Buying needed an account and a seven-step form, and the contact link was hidden at the bottom.
+
+Match each problem to an AIDA stage and give one fix.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Stage | Problem | Fix |
+|---|---|---|
+| Attention | Dull image, tiny text, weak headline | Bright before-and-after photo with "Clearer skin in 4 weeks" (only if true) |
+| Interest | Only chemical names | Explain in simple words how it helps acne or dry skin |
+| Desire | No reviews, results or offer | Add customer reviews and a first-order discount |
+| Action | Account and 7-step form, hidden link | Guest checkout, short form, big "Order now" button |
+
+**How to think:** follow the customer's path in order: see, understand, want, buy. Each problem stops one step.
+
+</details>
+
+### Problem 2: STP for a coffee shop
+
+A coffee shop near a university has students, office workers and families as visitors. It wants more regular customers. Do a short STP.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Step | Answer |
+|---|---|
+| Segmentation | Students (low budget, need study space), office workers (want speed), families (weekend visits) |
+| Targeting | Students: a large group, close by, and they come often |
+| Positioning | "The affordable and comfortable study cafe" |
+
+Supporting actions: free Wi-Fi, student discount, quiet tables.
+
+</details>
 
 ## Interview questions
 
