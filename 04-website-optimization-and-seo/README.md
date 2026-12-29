@@ -2,6 +2,14 @@
 
 [Back to main page](../README.md)
 
+## Quick recap
+
+- Good site: fast, mobile-friendly, simple, one clear CTA.
+- UI = how it looks. UX = how it feels to use.
+- Four SEO types: on-page, off-page, technical, local.
+- For Google Maps, use local SEO and a Google Business Profile.
+- CRO = more sales from the same visitors.
+
 ## A user-friendly website
 
 - Loads fast
@@ -190,6 +198,88 @@ Usability testing methods:
 | Revenue per visitor | Revenue / Visitors |
 
 Bounce is leaving after only one page. Exit is the last page of any visit.
+
+## Practice problems
+
+Try each one first. Then open the answer.
+
+### Problem 1: Restaurant website SEO
+
+A restaurant website has six problems: missing title tags and meta descriptions, slow pages, no XML sitemap, no backlinks, no Google Business Profile, and it is not mobile-friendly.
+
+1. Find the SEO type of each problem.
+2. Give one solution for each.
+3. Which should be fixed first, and why?
+4. Which SEO type helps it appear on Google Maps?
+
+<details>
+<summary><b>Show answer</b></summary>
+
+**Parts 1 and 2**
+
+| Problem | SEO type | Solution |
+|---|---|---|
+| Missing title tags and meta descriptions | On-page | Write one for each page, such as "Biryani Restaurant in Mirpur" |
+| Slow pages | Technical | Compress images, use caching |
+| No XML sitemap | Technical | Create one and submit it in Search Console |
+| No backlinks | Off-page | Ask food bloggers and local sites to link |
+| No Google Business Profile | Local | Create, verify and complete it |
+| Not mobile-friendly | Technical | Use a responsive design |
+
+**Part 3: what first?**
+
+Start with the **Google Business Profile**. It is free and quick, and people nearby search on Maps when they are hungry.
+
+| Order | Task | Reason |
+|---|---|---|
+| 1 | Google Business Profile | Free, quick, brings local customers |
+| 2 | Mobile-friendly design | Many people search for food on phones |
+| 3 | Titles and descriptions | Quick, helps ranking and clicks |
+| 4 | Speed | Slow pages lose visitors |
+| 5 | Sitemap | Easy, do it along with the others |
+| 6 | Backlinks | Important, but takes months |
+
+If the question is only about the website itself, mobile and speed are also good first answers. What matters is a clear reason.
+
+**Part 4**
+
+**Local SEO:** complete the profile, keep Name, Address and Phone the same everywhere, add photos and collect reviews.
+
+</details>
+
+### Problem 2: Which website type?
+
+Choose e-commerce, portfolio or lead generation for: (a) a photographer, (b) an online shoe shop, (c) a coaching center offering a free class.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Case | Type | Why |
+|---|---|---|
+| Photographer | Portfolio | Needs to show work |
+| Shoe shop | E-commerce | Needs to sell directly |
+| Coaching center | Lead generation | Needs contact details first |
+
+</details>
+
+### Problem 3: Many visitors, few buyers
+
+An online shop gets 10,000 visitors a month, but only 100 buy. 400 people add something to the cart. What is wrong and what would you test?
+
+<details>
+<summary><b>Show answer</b></summary>
+
+- Conversion rate = 100 / 10,000 x 100 = **1%**
+- Cart abandonment = (1 - 100/400) x 100 = **75%**
+
+Two weak points:
+
+1. Only 4% add to cart, so product pages may be weak. Test better photos, reviews and a clearer price.
+2. 75% leave the cart. Show delivery cost early, allow guest checkout and add payment options.
+
+Test one change at a time.
+
+</details>
 
 ## Interview questions
 
