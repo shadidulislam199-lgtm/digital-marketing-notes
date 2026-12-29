@@ -2,6 +2,14 @@
 
 [Back to main page](../README.md)
 
+## Quick recap
+
+- You own your email list. Never buy one.
+- Four stages: Data, Design, Delivery, Discovery.
+- Good subject line + one message + one clear CTA.
+- Segment = groups. Personalize = one person.
+- Delivery, open, click, conversion: each step is smaller than the one before.
+
 ## What is email marketing?
 
 Sending useful or promotional emails to people who agreed to receive them.
@@ -202,6 +210,89 @@ Interactive ideas: live content, a short poll, a small menu.
 | CTR in class | Clicks / **Opened** x 100 |
 
 The class example divides clicks by opened emails. Many tools call that **CTOR** and divide CTR by delivered emails. Say which one you use.
+
+## Practice problems
+
+Try each one first. Then open the answer.
+
+### Problem 1: All seven email metrics
+
+BookNest sent a "Summer Reading Festival" email to 2,500 subscribers. 50 emails could not be delivered. 980 people opened it, 245 clicked "Shop Now" and 98 bought. 15 unsubscribed. In the same month 120 new people joined.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+Delivered = 2,500 - 50 = **2,450**
+
+| Metric | Calculation | Answer |
+|---|---|---|
+| Delivery rate | 2,450 / 2,500 x 100 | 98% |
+| Open rate | 980 / 2,450 x 100 | 40% |
+| CTR (class method, from opens) | 245 / 980 x 100 | 25% |
+| Conversion rate (from clicks) | 98 / 245 x 100 | 40% |
+| Bounce rate | 50 / 2,500 x 100 | 2% |
+| Unsubscribe rate | 15 / 2,450 x 100 | 0.61% |
+| List growth rate | (120 - 15) / 2,500 x 100 | 4.2% |
+
+**Check:** delivery rate + bounce rate = 98% + 2% = 100%.
+
+**Different methods exist.** The class slide example divides opens and unsubscribes by emails **sent**. That gives an open rate of 39.2% and an unsubscribe rate of 0.6%. Many tools also divide clicks by delivered emails, which gives a CTR of 10%. Write your formula first, so the reader knows which one you used.
+
+</details>
+
+### Problem 2: Only two fixes allowed
+
+A cafe's emails reach the inbox, but few people buy. It can fix only two of these:
+
+- The same email goes to everyone
+- Subject line: "FREE!!! AMAZING OFFER TODAY ONLY"
+- No clear CTA
+- The sign-up form asks for 10 pieces of information
+
+<details>
+<summary><b>Show answer</b></summary>
+
+**Choose: a clear CTA and segmentation.** The problem is low conversion, and these two affect it most directly.
+
+| Fix | How it helps |
+|---|---|
+| Add one clear CTA, such as "Order your coffee" | Readers know exactly what to do, so more of them click and buy |
+| Segment the list, such as students and office workers | Each group gets an offer that suits it, so more people act |
+
+**Why not the others first?**
+
+- The subject line is weak and looks like spam. It should be the next fix, because it mainly affects opens.
+- The long form affects how many people **join** the list, not how many existing readers buy.
+
+Another choice can also be right if you connect it clearly to conversion.
+
+</details>
+
+### Problem 3: Write a membership email
+
+Write an email for FitLife, an online fitness platform, announcing a new membership offer to students.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+**Subject:** Your semester fitness plan, now 30% lower
+
+**Preview:** Workouts that fit between your classes.
+
+Hi Nadia,
+
+Classes start soon, and finding time to exercise is hard. With FitLife you can do 20-minute workouts at home, follow simple meal guides and ask a trainer online.
+
+Join before 15 January and get **30% off** your first three months.
+
+**[Start my plan]**
+
+The FitLife Team
+Unsubscribe | Contact us
+
+**Why it works:** a clear benefit in the subject, one offer, a real deadline and one CTA.
+
+</details>
 
 ## Interview questions
 
