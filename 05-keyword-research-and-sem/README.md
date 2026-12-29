@@ -2,6 +2,14 @@
 
 [Back to main page](../README.md)
 
+## Quick recap
+
+- Short-tail = broad and hard. Long-tail = specific and easier.
+- Search intent: learn, find a site, compare, buy.
+- Choose keywords by volume, competition and relevance.
+- White hat follows the rules. Black hat breaks them and risks a penalty.
+- SEO is slow and lasting. PPC is fast and stops with the budget.
+
 ## What is a keyword?
 
 A keyword is the word or phrase people type into a search engine. Keyword research finds which ones your customers use.
@@ -160,6 +168,88 @@ An SEO audit checks the health of a site and lists what to fix. Tools include SE
 ### robots.txt: a common mistake
 
 robots.txt controls **crawling**. It does not reliably keep a page out of search results. To keep a page out, use a **noindex** tag.
+
+## Practice problems
+
+Try each one first. Then open the answer.
+
+### Problem 1: White hat or black hat?
+
+BookVerse, a new online bookstore, has two ideas. Team A wants quality book reviews, better page titles and a faster site. Team B wants to buy thousands of backlinks, hide keywords and publish auto-made content.
+
+1. Name two white hat methods and how they help.
+2. What can happen after buying backlinks?
+3. Traffic fell after using hidden keywords. How can it recover?
+
+<details>
+<summary><b>Show answer</b></summary>
+
+**1. White hat methods**
+
+| Method | How it helps |
+|---|---|
+| Quality book reviews | Answer what readers search for, and earn natural links |
+| Better page titles | Show the topic clearly and bring more clicks |
+
+**2. Risks of bought backlinks**
+
+Search engines may ignore the links, lower the rankings, or remove pages from results. Money and trust are lost.
+
+**3. Recovery steps**
+
+1. Find and remove the hidden text
+2. Remove or disavow bad links
+3. Replace weak pages with useful content
+4. If there is a manual penalty, ask for a review in Search Console
+5. Watch traffic and be patient, because recovery takes time
+
+</details>
+
+### Problem 2: Choose the first keyword
+
+FitLife sells fitness equipment online and is new.
+
+| Keyword | Monthly searches | Competition |
+|---|---|---|
+| fitness equipment | 50,000 | High |
+| home gym equipment for small apartments | 2,500 | Low |
+| dumbbells | 20,000 | High |
+| best adjustable dumbbells for beginners | 1,800 | Low |
+
+1. Which one first?
+2. Which are short-tail and long-tail?
+3. How would a post called "Best Adjustable Dumbbells for Beginners: Complete Buying Guide" help?
+
+<details>
+<summary><b>Show answer</b></summary>
+
+**1.** Start with **"home gym equipment for small apartments"**. It has low competition, more searches than the other low-competition keyword, and clear intent.
+
+**2.**
+
+| Short-tail | Long-tail |
+|---|---|
+| fitness equipment | home gym equipment for small apartments |
+| dumbbells | best adjustable dumbbells for beginners |
+
+**3.** It matches people who are comparing before buying. They are beginners, they want one product type, and the guide can link to the product page. Fewer visitors come, but more of them may buy.
+
+</details>
+
+### Problem 3: Name the intent
+
+Give the intent and the best page for: (a) how to choose a laptop, (b) Dell laptop login, (c) buy Dell laptop under $500.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Search | Intent | Best page |
+|---|---|---|
+| how to choose a laptop | Informational | Buying guide |
+| Dell laptop login | Navigational | Official login or support page |
+| buy Dell laptop under $500 | Transactional | Product list with that price filter |
+
+</details>
 
 ## Interview questions
 
