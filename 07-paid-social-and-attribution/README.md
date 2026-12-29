@@ -86,6 +86,72 @@ flowchart LR
 
 If this shop used only last-click, it might stop the Facebook ads and later lose its email sales too. Week 12 covers models that share the credit.
 
+## More from class
+
+### Organic vs paid reach
+
+| Point | Organic | Paid |
+|---|---|---|
+| Who sees it | Mostly followers | People you choose |
+| Speed | Slow | Fast |
+| Cost | Time and content | Ad budget |
+
+Organic reach on many platforms has fallen, so brands often need some paid support.
+
+### Ads by platform
+
+| Platform | Formats | Good for |
+|---|---|---|
+| Facebook, Instagram | Image, video, carousel, collection | B2C, awareness |
+| YouTube | Skippable and non-skippable video | Stories, demos |
+| LinkedIn | Sponsored content, message ads | B2B |
+| TikTok | In-feed short video | Young audience |
+
+### Four kinds of targeting
+
+| Kind | Based on |
+|---|---|
+| Demographic | Age, gender, place, job |
+| Interest | Pages and topics they like |
+| Behavioral | Purchases, device use |
+| Custom audience | Your customer list or website visitors |
+
+### Budget control
+
+- **Daily budget:** about how much to spend each day
+- **Lifetime budget:** total for the whole campaign
+
+### Improving with data
+
+~~~mermaid
+flowchart LR
+    A["Measure"] --> B["Analyze"] --> C["Adjust"] --> A
+~~~
+
+Adjust the audience, the creative, then the bid and budget. Compare results with the goal and with past campaigns.
+
+### Attribution practice
+
+A customer sees a shop on Instagram, later reads its blog, then clicks a Google ad and buys.
+
+| Model | Credit | Best for | Weak point |
+|---|---|---|---|
+| First-click | Instagram | Judging awareness ads | Ignores later steps |
+| Last-click | Google ad | Judging closing ads | Ignores earlier steps |
+
+### Planning a simple ad campaign
+
+| Part | Example |
+|---|---|
+| Product | Online spoken English course |
+| Audience | Students 18-25 in Bangladesh who want jobs |
+| Platform | Facebook, because many of them use it |
+| Objective | 60 sign-ups in 20 days |
+| Headline | "Speak English with confidence in 60 days" |
+| Message and CTA | "Live classes in the evening. Book a free trial." |
+| Budget | 12,000 Tk, 600 Tk per day for 20 days |
+| Expected CPA | 12,000 / 60 = 200 Tk |
+
 ## Interview questions
 
 **1. What is retargeting?**
@@ -103,3 +169,11 @@ People see the same ad too often and stop responding. Change the creative or wid
 **4. What is wrong with last-click attribution?**
 
 It gives all credit to the final step, so channels that create awareness look useless.
+
+**5. What is the difference between organic and paid reach?**
+
+Organic is seen naturally, mostly by followers. Paid is shown to chosen people for money.
+
+**6. When would you use CPM, CPC and CPA?**
+
+CPM for awareness, CPC for traffic, CPA for sales or sign-ups.
