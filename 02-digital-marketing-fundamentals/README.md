@@ -91,6 +91,72 @@ Segmentation bases:
 | Buyer's journey | Planning content for each stage |
 | AIDA | Writing one ad, page or email |
 
+## More from class
+
+### Buyer's journey: goal and mistake to avoid
+
+| Stage | Marketing goal | What to do | Avoid |
+|---|---|---|---|
+| Awareness | Educate | Explain the problem with blogs and short videos | Pushing the product too early |
+| Consideration | Help compare | Comparisons, demos, testimonials | Hiding weak points |
+| Decision | Convert | Clear CTA, reviews, easy returns, discount | A slow or confusing checkout |
+
+At the decision stage, trust and convenience matter as well as price.
+
+### Six parts of a persona
+
+Age, profession, interests, pain points, goals and preferred platform.
+
+### Persona connected to the funnel
+
+Example persona: Tania, 23, student, wants a light laptop, small budget, watches YouTube reviews.
+
+| Stage | What reaches her |
+|---|---|
+| Awareness | A short Facebook video on "light laptops for campus" |
+| Consideration | A YouTube comparison of three budget models |
+| Decision | Student discount, EMI and 7-day return |
+
+### Building a persona
+
+~~~mermaid
+flowchart LR
+    A["Gather data"] --> B["Find patterns"] --> C["Write the profile"] --> D["Use it and update it"]
+~~~
+
+### More about AIDA
+
+- Introduced by **Elias St. Elmo Lewis** in 1898.
+- It works like a funnel: fewer people remain at each step. If 1,000 people notice an ad, perhaps 300 stay interested and 50 buy.
+- **Desire** is built with reviews, emotion and a **USP** (Unique Selling Proposition: what makes you different).
+- **Action** needs a clear CTA, few steps, and honest urgency.
+- Retarget the people who dropped out.
+
+### Targeting strategies
+
+| Strategy | Meaning | Example |
+|---|---|---|
+| Mass | One message for everyone | Salt, sugar |
+| Differentiated | Different message for each segment | Nike lines for athletes and casual users |
+| Niche | One small, special group | Vegan sportswear |
+
+Choose a segment by its size, growth, competition, fit with the brand and profit.
+
+### Positioning examples
+
+| Brand | Position |
+|---|---|
+| Apple | Premium and innovative |
+| Xiaomi | Good features at a low price |
+
+### STP example: coffee shop
+
+| Step | Decision |
+|---|---|
+| Segmentation | Students, office workers, families |
+| Targeting | University students |
+| Positioning | "Affordable and comfortable place to study" |
+
 ## Interview questions
 
 **1. What is the difference between reach and impressions?**
@@ -108,3 +174,11 @@ Without it, the message is too general and the budget goes to people who will no
 **4. How would you create a persona?**
 
 Use surveys, interviews, sales data and analytics, find common patterns, then write one clear profile.
+
+**5. What are the main targeting strategies?**
+
+Mass (one message for all), differentiated (a message per segment) and niche (one small group).
+
+**6. What is a USP?**
+
+Unique Selling Proposition: the clear reason to choose you over a competitor.
