@@ -92,6 +92,75 @@ Quality Score has three parts:
 
 **Negative keywords** stop the ad from showing. Example: a shop selling new shoes adds "free" and "used".
 
+## More from class
+
+### Why SEO matters
+
+- More visibility and organic traffic
+- Better user experience
+- Lower ad cost over time
+- More local visits
+- An advantage over slower competitors
+
+### White hat vs black hat in detail
+
+| White hat | Black hat |
+|---|---|
+| Original, useful content | Copied (duplicate) content |
+| Alt text that describes the image | Invisible text in the background color |
+| Natural, relevant links | Bought spam links |
+| Unique page titles | Keyword stuffing |
+| Same page for users and bots | **Cloaking**: showing bots a different page |
+
+**Recovering from a penalty:** remove the hidden text and bad links, fix the content, then ask Google to review the site in Search Console.
+
+### Branded vs non-branded keywords
+
+| Type | Example | Who searches |
+|---|---|---|
+| Branded | "Bata shoes price" | People who know you |
+| Non-branded | "comfortable office shoes" | People who do not know you yet |
+
+### Three filters for choosing a keyword
+
+~~~mermaid
+flowchart LR
+    A["Search volume: enough people?"] --> B["Competition: can we rank?"] --> C["Relevance: right audience?"] --> D["Use it"]
+~~~
+
+Example for a new plant shop:
+
+| Keyword | Searches | Competition | Decision |
+|---|---|---|---|
+| plants | 40,000 | High | Later |
+| indoor plants for low light rooms | 1,500 | Low | Start here |
+
+The numbers are for practice. The second keyword has fewer searches but clear intent and a real chance to rank.
+
+### Choosing a tool
+
+| Stage | Tool |
+|---|---|
+| Beginner | Google Keyword Planner, Ubersuggest |
+| Growing team | Semrush, Ahrefs |
+
+### SEO audit
+
+An SEO audit checks the health of a site and lists what to fix. Tools include SEOptimer, SEOmator and Ubersuggest.
+
+| Area | What is checked |
+|---|---|
+| On-page | Titles, meta descriptions, headings, word count |
+| Performance | Load speed, image size |
+| Usability | Mobile view |
+| Links | Broken links, backlinks |
+| Security | SSL, HTTPS redirect |
+| Social | Linked social profiles |
+
+### robots.txt: a common mistake
+
+robots.txt controls **crawling**. It does not reliably keep a page out of search results. To keep a page out, use a **noindex** tag.
+
 ## Interview questions
 
 **1. Why choose long-tail keywords?**
@@ -109,3 +178,15 @@ A better Quality Score raises Ad Rank.
 **4. What are negative keywords?**
 
 Words that block your ad from irrelevant searches, which saves budget.
+
+**5. How do you select a keyword?**
+
+Check three things: search volume, competition and relevance to the business.
+
+**6. What is cloaking?**
+
+Showing search engines a different page from the one users see. It is black hat and can cause a penalty.
+
+**7. What is an SEO audit?**
+
+A health check of a website that finds problems in content, speed, links, mobile use and security.
