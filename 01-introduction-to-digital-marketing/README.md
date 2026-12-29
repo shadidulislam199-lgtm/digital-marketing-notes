@@ -83,6 +83,74 @@ They work best together. Example: a TV ad creates awareness, and a search ad cat
 
 Freelancers find work on platforms such as Upwork and Fiverr. A small portfolio with real results matters more than a long list of skills.
 
+## More from class
+
+### Marketing in one line
+
+Marketing means understanding what customers need, creating value for them, and giving them a reason to choose you.
+
+### Two growth case studies
+
+| Company | What they did | Lesson |
+|---|---|---|
+| Airbnb | Made it easy for hosts to post their listing on Craigslist too, so it reached a large existing audience | Go where the users already are. Check the platform's rules first. |
+| Dropbox | Gave free storage to both the person who invited and the friend who joined. Users grew from 100,000 to 4 million in 15 months | A reward that costs little can make users bring more users |
+
+This is called **growth hacking**: using product and technical ideas to grow without a large ad budget.
+
+### Digital marketing as a system
+
+~~~mermaid
+flowchart LR
+    A["Input: user data"] --> B["Processing: segment and target"] --> C["Output: ads, email, content"] --> D["Feedback: clicks, sales"]
+    D --> A
+~~~
+
+Traditional marketing has almost no fast feedback, so it is like an open loop. Digital marketing is a closed loop.
+
+### Web 1.0, 2.0 and 3.0
+
+| Stage | Main idea | Marketing |
+|---|---|---|
+| Web 1.0 | Read-only pages | Banner ads, email blasts |
+| Web 2.0 | Users create and share | SEO, PPC, social media, content |
+| Web 3.0 | Smart, AI-driven, data-connected | Personalized and predictive marketing |
+
+### New technology in marketing
+
+| Technology | Use |
+|---|---|
+| IoT | Smart devices give usage and location signals |
+| Chatbots | Answer questions and collect leads 24/7 |
+| Big data | Predicts who may leave or buy next |
+
+### The marketing funnel
+
+Awareness, then Interest or Consideration, then Conversion. People drop at every stage, so measure each step and fix the weakest one.
+
+### Organic vs paid acquisition cost
+
+**CAC** (Customer Acquisition Cost) = Total marketing cost / New customers
+
+Organic channels are slow but usually get cheaper over time. Paid channels are fast but stop when the budget stops. Most companies mix both.
+
+### Technical terms worth knowing
+
+| Term | Meaning |
+|---|---|
+| robots.txt | Tells crawlers which parts of a site not to crawl |
+| Canonical tag | Tells search engines which copy of a page is the main one |
+| PageRank | Google's early method: a page is important if important pages link to it |
+| Structured data | Code that explains page content to search engines |
+| Native ad | An ad that matches the look of the page and is marked as sponsored |
+| CRM | System that stores customer contacts and history |
+| Lead scoring | Giving points to leads to see who is most likely to buy |
+
+### Two careers that suit CSE students
+
+- **Technical SEO specialist:** page speed, site structure, structured data
+- **Marketing technologist or analyst (MarTech):** GA4, SQL, automation, A/B testing
+
 ## Interview questions
 
 **1. What is digital marketing?**
@@ -100,3 +168,11 @@ No. TV and billboards still give mass reach and trust. Many brands combine both.
 **4. Explain owned, earned and paid media.**
 
 Owned is what you control, earned is what others say about you, paid is what you buy.
+
+**5. How did Dropbox grow so fast?**
+
+A two-sided referral reward: both the inviter and the new user got free storage.
+
+**6. Why is digital marketing called a closed-loop system?**
+
+Results such as clicks and sales come back quickly and are used to improve the next action.
