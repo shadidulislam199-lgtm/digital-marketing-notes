@@ -317,6 +317,26 @@ The campaign made a profit over its ad cost, because ROI is above 0.
 
 </details>
 
+## Group work and discussion
+
+**Discussion: Which metric matters most?**
+
+<details>
+<summary><b>Show sample answer</b></summary>
+
+It depends on the goal.
+
+| Goal | Most useful metric |
+|---|---|
+| Awareness | Reach |
+| Traffic | CTR, CPC |
+| Sales | Conversion rate, CPA |
+| Profit | ROI |
+
+If only one is allowed for a business, ROI is a strong choice, because it shows whether the money came back. But ROI alone does not show **where** the problem is, so read it with the others.
+
+</details>
+
 ## Interview questions
 
 **1. What is a KPI?**
