@@ -76,6 +76,60 @@ SMO means improving the profile and posts so they are easy to find and share.
 | Focus | Improving profile and posts | Full marketing, including paid ads |
 | Cost | Mostly free | Free and paid |
 
+## More from class
+
+### Why it matters
+
+| Benefit | Meaning |
+|---|---|
+| Visibility | Small brands can be seen next to big ones |
+| Engagement | Direct talk with customers |
+| Awareness | Regular posts keep the brand in mind |
+
+### Audience by platform
+
+| Platform | Main audience | How they behave |
+|---|---|---|
+| Facebook | Wide, often 25-54 | Scroll, join groups |
+| Instagram | Often 18-34 | Look for inspiration |
+| LinkedIn | Professionals | Look for solutions and jobs |
+| TikTok | Gen Z | Want a hook in the first seconds |
+| YouTube | All ages | Search and learn |
+
+### Platform by objective
+
+| Objective | Platforms | Content |
+|---|---|---|
+| Awareness | Facebook, Instagram, TikTok | Shareable visuals |
+| Leads | LinkedIn, Facebook lead ads | Webinar, free guide |
+| Engagement | Instagram, TikTok, Facebook Groups | Polls, Q&A |
+| Sales | Instagram, Facebook, YouTube | Demos, reviews, retargeting |
+
+### Platform by business
+
+| Business | Choice |
+|---|---|
+| B2B software | LinkedIn |
+| Fashion | Instagram and TikTok |
+| Local restaurant | Facebook and Instagram |
+| School or university | YouTube and LinkedIn |
+
+Demographics tell you **who** the person is. **Psychographics** tell you **why** they buy: interests, values, lifestyle and problems.
+
+### What each engagement signal means
+
+| Signal | Meaning |
+|---|---|
+| Like | Quick approval |
+| Comment | Wants to talk |
+| Share | Worth showing others, brings new reach |
+| Save | Useful enough to come back to |
+| Click | Interested in the next step |
+
+### Clear message
+
+One post, one message. Use simple words, one strong visual and one CTA. Ask customers to post their own photos too. This is **UGC** (user-generated content), and people trust it.
+
 ## Interview questions
 
 **1. How do you choose a platform?**
@@ -93,3 +147,11 @@ A plan that shows what to post, where, when and why. It keeps posting regular.
 **4. What is the difference between SMO and SMM?**
 
 SMO improves the profile and posts. SMM is the wider work, including paid campaigns.
+
+**5. Which is stronger, a like or a share?**
+
+A share. It shows higher value and takes the post to new people.
+
+**6. What is UGC?**
+
+User-generated content: photos, videos or reviews made by customers, not by the brand.
