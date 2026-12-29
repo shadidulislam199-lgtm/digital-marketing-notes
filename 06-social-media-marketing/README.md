@@ -2,6 +2,14 @@
 
 [Back to main page](../README.md)
 
+## Quick recap
+
+- Choose platforms by goal and audience, then do 2 or 3 well.
+- Facebook = wide, Instagram = visual, LinkedIn = B2B, TikTok = young, YouTube = search and learning.
+- Content types: educate, entertain, inspire, promote.
+- One post = one message + one CTA.
+- Shares and saves are stronger signals than likes.
+
 ## What is social media marketing?
 
 It means using social platforms to build awareness, talk to customers and drive traffic or sales.
@@ -129,6 +137,52 @@ Demographics tell you **who** the person is. **Psychographics** tell you **why**
 ### Clear message
 
 One post, one message. Use simple words, one strong visual and one CTA. Ask customers to post their own photos too. This is **UGC** (user-generated content), and people trust it.
+
+## Practice problems
+
+Try each one first. Then open the answer.
+
+### Problem 1: Instagram and LinkedIn for a cafe
+
+A local cafe wants to start social media marketing.
+
+1. Give three reasons why it matters.
+2. Plan Instagram and LinkedIn: one goal and one content example for each.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+**1. Three reasons**
+
+- **Visibility:** people nearby discover the cafe
+- **Engagement:** customers can ask, review and share
+- **Awareness:** regular posts keep the cafe in mind at low cost
+
+**2. Platform plan**
+
+| Platform | Goal | Content | Why it fits |
+|---|---|---|---|
+| Instagram | Bring visitors and followers | A 15-second Reel of coffee being made, with "Tag your coffee friend" | Visual, younger audience |
+| LinkedIn | Get office orders and event bookings | A post on "Coffee and snacks for your office meeting" with a photo from a real event | Professionals and companies |
+
+**Key point:** the same post should not be copied to both. The audience and goal are different.
+
+</details>
+
+### Problem 2: Choose the platform
+
+Pick a platform and a reason for: (a) accounting software for companies, (b) trendy clothes for teenagers, (c) a university showing its courses.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Case | Platform | Reason |
+|---|---|---|
+| Accounting software | LinkedIn | Decision makers are there |
+| Teen clothes | TikTok, Instagram | Young, visual, trend-based |
+| University | YouTube, Facebook | Campus videos, and parents and students search there |
+
+</details>
 
 ## Interview questions
 
