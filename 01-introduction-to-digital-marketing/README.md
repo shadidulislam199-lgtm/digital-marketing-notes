@@ -159,6 +159,45 @@ Organic channels are slow but usually get cheaper over time. Paid channels are f
 - **Technical SEO specialist:** page speed, site structure, structured data
 - **Marketing technologist or analyst (MarTech):** GA4, SQL, automation, A/B testing
 
+## Group work and discussion
+
+These have no single correct answer. The answers below are samples.
+
+**1. Discussion: Why did you choose your current phone?**
+
+<details>
+<summary><b>Show sample answer</b></summary>
+
+A sample answer: "I saw a YouTube review, my friend had the same brand, and it was within my budget."
+
+| Reason | Marketing idea behind it |
+|---|---|
+| YouTube review | Content marketing |
+| Friend's advice | Word of mouth, earned media |
+| Price fits | Positioning as good value |
+
+**Lesson:** one sale usually comes from many touch points, not one ad.
+
+</details>
+
+**2. Activity: Digital presence audit. Choose a brand and check its website, social media, content and ads. Give one recommendation.**
+
+<details>
+<summary><b>Show sample answer</b></summary>
+
+Sample for an invented brand, "Rongin Fashion".
+
+| Area | How to check | Finding |
+|---|---|---|
+| Website and SEO | PageSpeed Insights, Google search | Slow on mobile, not on page 1 for "cotton panjabi" |
+| Social media | Look at the last 20 posts | Posts daily, but only product photos |
+| Content | Blog and video pages | No size guide or styling tips |
+| Paid ads | Meta Ad Library, Google Ads Transparency Center | 3 active ads, all with discounts |
+
+**One recommendation:** make short "how to style" videos and a size guide. They help buyers decide and also bring search traffic.
+
+</details>
+
 ## Interview questions
 
 **1. What is digital marketing?**
