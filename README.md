@@ -33,8 +33,8 @@ Email: sumitalam@bubt.edu.bd
 | 08 | [Email Marketing](08-email-marketing/README.md) |
 | 09 | [Content Marketing](09-content-marketing/README.md) |
 | 10 | [Affiliate and Influencer Marketing](10-affiliate-and-influencer-marketing/README.md) |
-| 11 | [E-commerce and Digital Business Models](11-ecommerce-and-digital-business-models/README.md) |
-| 12 | [Data Analytics and Performance](12-data-analytics-and-performance/README.md) |
+| 11 | [E-commerce, Business Models and Managing Digital Marketing](11-ecommerce-and-digital-business-models/README.md) |
+| 12 | [Data Analytics and the Digital Marketing Plan (SOSTAC)](12-data-analytics-and-performance/README.md) |
 | 13 | [Case Study and Future Trends](13-case-study-and-future-trends/README.md) |
 | 14 | [Final Review: formulas and quick revision](14-final-review/README.md) |
 
@@ -43,7 +43,7 @@ Email: sumitalam@bubt.edu.bd
 - **Learning a topic:** open the week and read from the top.
 - **Before an interview:** start with [Week 14](14-final-review/README.md), then read the interview questions at the end of each week.
 
-The notes follow the course syllabus. Examples and numbers are made for practice.
+The notes follow the course syllabus and the topics covered in the class slides. They are written in simple words. Most examples and numbers are made for practice.
 
 ## Author
 
