@@ -2,6 +2,14 @@
 
 [Back to main page](../README.md)
 
+## Quick recap
+
+- Give value first, and sales follow.
+- Plan first, create later.
+- Content calendar = what, when, where, who.
+- Evergreen content works for a long time.
+- Creating is half the work. Distribution is the other half.
+
 ## What is content marketing?
 
 Creating and sharing useful content to attract the right audience and lead them to action over time.
@@ -171,6 +179,64 @@ Three features of native ads: content-led, fits the page, and the user chooses t
 | Keyword ranking | Position in search results |
 | Traffic sources | Search, direct, referral, social or paid |
 | Impressions | How often it was shown |
+
+## Practice problems
+
+Try each one first. Then open the answer.
+
+### Problem 1: Five-day content calendar
+
+StudySphere is a student app for finding study partners, sharing notes and AI tutoring. Make a 5-day Instagram plan for "Exam Survival Week" to get downloads and build community.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Day | Type | Theme | Caption | CTA | Goal |
+|---|---|---|---|---|---|
+| Sun | Reel | Exam panic | "3 exams, 2 days, 0 notes? You are not alone. 😅 #ExamSurvival" | Tag a friend who needs this | Awareness |
+| Mon | Carousel | 5 quick study tips | "Save this before your next all-nighter. 📚 #StudyTips" | Save the post | Engagement |
+| Tue | Story poll | Alone or group? | "How do you study best? Vote now. 👀" | Vote | Engagement |
+| Wed | Reel | Finding a study partner in the app | "From stuck to solved, together. 🤝 #StudySphere" | Link in bio to download | Conversion |
+| Thu | Static post | A student's story | "Shared notes saved my week. What saved yours? 💬" | Comment, then download | Community, conversion |
+
+**Idea behind the order:** first get attention, then help, then ask for the download. This is close to AIDA.
+
+</details>
+
+### Problem 2: Blogs are not working
+
+A cafe has posted blogs for two weeks, but traffic and engagement are low. What other content can it use?
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Content | Example | Benefit |
+|---|---|---|
+| Short video | Making latte art | High reach |
+| Photos | New dishes, happy customers | Good for Instagram |
+| Infographic | "Which coffee has more caffeine?" | Easy to share |
+| Customer content | Repost customers' photos with permission | Builds trust |
+| Poll or quiz | "Hot or iced?" | Quick engagement |
+| Email | Weekly offer | Brings people back |
+
+Also, two weeks is short for a blog. SEO often takes months, so keep the best posts and share them on social media.
+
+</details>
+
+### Problem 3: Three-day campaign
+
+FitLife wants new members from students and young professionals before the semester. Plan three days.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Day | Type | Topic | Platform | Objective |
+|---|---|---|---|---|
+| 1 | Reel | "No time for the gym? Try 10 minutes" | Instagram, TikTok | Awareness |
+| 2 | Carousel | "5 desk stretches for students and office workers" | Instagram, LinkedIn | Interest |
+| 3 | Member story with offer | "How Rafi trained during exams" + 30% off | Facebook, Instagram | Conversion |
+
+</details>
 
 ## Interview questions
 
