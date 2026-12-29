@@ -74,6 +74,82 @@ ROI = (15,000 - 10,000) / 10,000 x 100 = **50%**
 
 Known laws: **GDPR** (EU data privacy) and **CAN-SPAM** (US commercial email).
 
+## More from class
+
+### Matching objectives to KPIs
+
+| Objective | KPI |
+|---|---|
+| Increase sales | Conversion rate |
+| Increase engagement | Likes, comments, shares |
+| Drive traffic | Visitors, sessions |
+| Brand awareness | Reach, impressions |
+| Reduce ad cost | CPC, CPM |
+
+An objective is the destination. A KPI is the GPS that shows if you are on the way.
+
+### What is a campaign?
+
+A planned set of activities with one goal. Example: for an Eid offer, a pizza shop runs Facebook ads, sends SMS and shares coupons. Together they are one campaign.
+
+### ROI formula used in class
+
+**ROI = (Revenue - Cost) / Cost x 100**
+
+Example: revenue 15,000 Tk, campaign cost 5,000 Tk. ROI = (15,000 - 5,000) / 5,000 x 100 = **200%**
+
+This simple version uses only the campaign cost. The earlier example on this page also subtracts the cost of making the product, so it gives a lower and more realistic value. In an exam, use the class formula unless product cost is given.
+
+### More formulas
+
+| KPI | Formula | Example |
+|---|---|---|
+| Engagement rate | (Likes + Comments + Shares) / Reach x 100 | (300 + 60 + 40) / 8,000 x 100 = 5% |
+| Bounce rate | Single-page exits / Total visits x 100 | 900 / 3,000 x 100 = 30% |
+| Churn rate | Users who left / Total users x 100 | 60 / 500 x 100 = 12% |
+
+### Comparing platforms
+
+| Platform | Impressions | Clicks | Sales | Cost (Tk) | Revenue (Tk) |
+|---|---|---|---|---|---|
+| Facebook | 100,000 | 3,000 | 120 | 24,000 | 72,000 |
+| Instagram | 80,000 | 4,000 | 200 | 40,000 | 110,000 |
+| Google Ads | 50,000 | 2,000 | 160 | 30,000 | 105,000 |
+
+| Platform | CTR | CPC | Conversion rate | ROI |
+|---|---|---|---|---|
+| Facebook | 3% | 8 Tk | 4% | 200% |
+| Instagram | 5% | 10 Tk | 5% | 175% |
+| Google Ads | 4% | 15 Tk | 8% | 250% |
+
+How to decide:
+
+- **Awareness:** Facebook, most impressions
+- **Engagement:** Instagram, highest CTR
+- **Cheap clicks:** Facebook, lowest CPC
+- **Sales and extra budget:** Google Ads, highest conversion rate and ROI
+
+A high CPC is not always bad. Google has the most expensive clicks here but the best return.
+
+### Reading metrics together
+
+| Pattern | Meaning |
+|---|---|
+| High impressions, low CTR | Weak creative |
+| High CTR, high bounce rate | Landing page does not match the ad |
+| High engagement, few sales | Good content, weak offer |
+
+### More ethics and law
+
+| Issue | Why it is a problem |
+|---|---|
+| Clickbait | Breaks trust, raises bounce rate |
+| False urgency ("Only 5 left" when there are 100) | Misleads the buyer |
+| AI images shown as real results | Can mislead, so disclose them |
+| Tracking without cookie consent | Not allowed under laws such as GDPR |
+
+Other laws to know: **CCPA** (California privacy). In the US, the **FTC** requires honest ads and clear sponsorship labels.
+
 ## Interview questions
 
 **1. What is a KPI?**
@@ -91,3 +167,11 @@ ROAS compares revenue with ad cost only. ROI uses profit after costs, so ROAS ca
 **4. What is a vanity metric?**
 
 A number that looks good but does not connect to a business goal, such as likes with no sales.
+
+**5. Which platform gets the extra budget?**
+
+Usually the one with the best ROI for the goal, after checking that it can still grow. Do not decide from CPC alone.
+
+**6. What is churn rate?**
+
+The share of customers who stop using the product in a period.
