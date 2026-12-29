@@ -2,6 +2,14 @@
 
 [Back to main page](../README.md)
 
+## Quick recap
+
+- SOSTAC: Situation, Objectives, Strategy, Tactics, Actions, Control.
+- SWOT: strengths and weaknesses are inside. Opportunities and threats are outside.
+- Strategy = long-term direction. Tactics = short-term steps.
+- A/B test: change one thing, wait for enough data.
+- UTM tags show where visitors came from.
+
 ## Why analytics?
 
 It shows what happened, why it happened and what to do next.
@@ -237,6 +245,130 @@ Decide what is measured, who measures it, how often, and who acts on it. If resu
 | Repeat visits | Visitors who come back |
 | Multivariate test | Tests several changes together, needs more traffic than A/B |
 | Feedback tools | Surveys, page ratings, satisfaction forms |
+
+### SWOT and the four strategies (TOWS)
+
+| | Helpful | Harmful |
+|---|---|---|
+| **Inside the company** | Strengths | Weaknesses |
+| **Outside the company** | Opportunities | Threats |
+
+After the SWOT, combine the parts to make strategies:
+
+| Strategy | Combine | Idea |
+|---|---|---|
+| SO | Strength + Opportunity | Attack: use what we do well to grow |
+| ST | Strength + Threat | Defend: use what we do well to stay safe |
+| WO | Weakness + Opportunity | Improve: use the chance to fix a weakness |
+| WT | Weakness + Threat | Protect: reduce weakness and avoid danger |
+
+### KPI pyramid
+
+Different people need different numbers.
+
+| Level | Who reads it | Examples |
+|---|---|---|
+| Top | Owner, directors | ROI, sales, market share, NPS |
+| Middle | Managers | Conversion rate, leads, cost per order |
+| Bottom | Analytics team | Page views, time on page, likes, A/B results |
+
+### Sales funnel with numbers
+
+~~~mermaid
+flowchart TD
+    A["Visitors: 2,000 a month"] -->|10%| B["Leads: 200"] -->|25%| C["Qualified leads: 50"] -->|20%| D["Customers: 10"] --> E["10 x 5,000 Tk = 50,000 Tk a month"]
+~~~
+
+Yearly sales = 50,000 x 12 = **600,000 Tk**.
+
+Working backward is very useful for planning. To get 20 customers: 20 / 20% = 100 qualified leads, 100 / 25% = 400 leads, 400 / 10% = **4,000 visitors**.
+
+### Gantt chart
+
+A table that shows which activity runs in which month.
+
+| Tactic | Jan | Feb | Mar | Budget (Tk) |
+|---|---|---|---|---|
+| Website update | X | X | | 25,000 |
+| Social media | X | X | X | 30,000 |
+| Email | | X | X | 10,000 |
+
+## Practice problems
+
+Try each one first. Then open the answer.
+
+### Problem 1: SWOT and strategies for FitLife Gym
+
+FitLife Gym is near three universities. It has affordable plans, experienced trainers, links with student clubs and loyal members. Its budget and space are small and its app has few features. Interest in fitness is growing, and it could work with universities and influencers. But big gym chains with discounts and cheap online platforms have arrived.
+
+Make the SWOT and one SO, ST, WO and WT strategy.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+**SWOT**
+
+| Strengths | Weaknesses |
+|---|---|
+| Near three universities | Small marketing budget |
+| Experienced trainers | Small space |
+| Links with student clubs, loyal members | App has few features |
+
+| Opportunities | Threats |
+|---|---|
+| Growing interest in fitness | Big chains with heavy discounts |
+| Partnership with universities | Cheap online platforms |
+| Fitness influencers | Rivals' advanced apps |
+
+**Strategies**
+
+| Type | Strategy |
+|---|---|
+| SO | Use student club links to run a "Campus Fitness Month" with the universities |
+| ST | Offer trainer-made personal plans that discount chains and apps cannot easily copy |
+| WO | Work with small local influencers on free membership or commission, to reach people with a small budget |
+| WT | Do not fight on price. Focus on small-group classes for students and improve only the most used app feature: booking |
+
+**Tip:** strengths and weaknesses are inside the business. Opportunities and threats are outside. Big gym chains are a threat, not a weakness.
+
+</details>
+
+### Problem 2: Funnel planning
+
+A company has 1,600 visitors a month. 10% become leads, 25% of leads are qualified, and 25% of those buy. The average sale is £10,000. Find monthly customers and yearly sales.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Step | Calculation | Result |
+|---|---|---|
+| Leads | 1,600 x 10% | 160 |
+| Qualified leads | 160 x 25% | 40 |
+| Customers | 40 x 25% | 10 a month |
+| Yearly customers | 10 x 12 | 120 |
+| Yearly sales | 120 x 10,000 | £1,200,000 |
+
+**Extra thought:** raising the last step from 25% to 30% gives 12 customers a month without any new visitors.
+
+</details>
+
+### Problem 3: Which part of SOSTAC?
+
+(a) "Raise online sales by 15% in 6 months" (b) "Rivals deliver in one day" (c) "Check the conversion rate every Monday" (d) "Post three Reels a week" (e) "Become the first choice for students" (f) "Tania makes the video by 5 March"
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Statement | Part |
+|---|---|
+| a | Objectives |
+| b | Situation |
+| c | Control |
+| d | Tactics |
+| e | Strategy |
+| f | Actions |
+
+</details>
 
 ## Interview questions
 
