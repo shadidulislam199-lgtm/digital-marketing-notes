@@ -258,6 +258,81 @@ FitLife, an online fitness platform for students and young professionals, wants 
 
 </details>
 
+## Group work and discussion
+
+These have no single correct answer. The answers below are samples.
+
+**1. What can go wrong if a merchant does not check its affiliates?**
+
+<details>
+<summary><b>Show sample answer</b></summary>
+
+- False claims, such as "100% cure"
+- Fake clicks or fake leads
+- The brand appears on bad websites
+- Customers lose trust, and the merchant may face legal trouble
+
+**Prevention:** check the affiliate first, write clear rules, and review the traffic every month.
+
+</details>
+
+**2. Could affiliate marketing work for a brand you follow?**
+
+<details>
+<summary><b>Show sample answer</b></summary>
+
+Sample: an online bookshop. **Yes**, because book reviewers already recommend books, the product is easy to link, and the shop pays only after a sale.
+
+It fits less well when the profit per sale is very small or the sale happens only by phone, because tracking is hard.
+
+</details>
+
+**3. Which affiliate type would you trust most: unattached, related or involved?**
+
+<details>
+<summary><b>Show sample answer</b></summary>
+
+**Involved**, because this person has used the product and can speak about good and bad sides. It is still important that they say they earn a commission.
+
+</details>
+
+**4. As a merchant, would you pay per sale, per lead or per click?**
+
+<details>
+<summary><b>Show sample answer</b></summary>
+
+| Model | Best when | Risk for the merchant |
+|---|---|---|
+| Per sale | You sell online directly | Lowest |
+| Per lead | You sell services, such as coaching | Medium: leads may be weak |
+| Per click | You want traffic quickly | Highest: clicks may not buy |
+
+For a new shop, pay per sale is usually the safest.
+
+</details>
+
+**5. Activity: Design your own affiliate program.**
+
+<details>
+<summary><b>Show sample answer</b></summary>
+
+| Part | Sample |
+|---|---|
+| Business | "Pora Lekha", an invented shop selling study planners at 500 Tk |
+| Payment model | Pay per sale |
+| Commission | 12% = 60 Tk per sale. Enough to interest affiliates, and it still leaves profit |
+| Affiliate 1 | Student YouTubers (involved) |
+| Affiliate 2 | Study-tips blogs (related) |
+| Expected clicks | 3,000 a month |
+| Conversion rate | 2% = 60 sales |
+| Revenue | 60 x 500 = 30,000 Tk |
+| Commission cost | 60 x 60 = 3,600 Tk |
+| Merchant ROI | (30,000 - 3,600) / 3,600 x 100 = 733.3% (product cost not included) |
+
+**Rules:** affiliates must show that the link is an affiliate link, and must not promise better grades.
+
+</details>
+
 ## Interview questions
 
 **1. How does affiliate marketing work?**
