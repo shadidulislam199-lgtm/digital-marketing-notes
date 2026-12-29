@@ -86,13 +86,17 @@ Freelancers find work on platforms such as Upwork and Fiverr. A small portfolio 
 ## Interview questions
 
 **1. What is digital marketing?**
+
 Promoting products or services through digital channels, with results that can be measured.
 
 **2. What is the main advantage over traditional marketing?**
+
 Precise targeting and measurable results. You can see which ad brought which sale.
 
 **3. Is traditional marketing dead?**
+
 No. TV and billboards still give mass reach and trust. Many brands combine both.
 
 **4. Explain owned, earned and paid media.**
+
 Owned is what you control, earned is what others say about you, paid is what you buy.
