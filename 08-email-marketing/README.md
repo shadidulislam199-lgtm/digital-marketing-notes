@@ -112,6 +112,97 @@ Open rate is not fully reliable. Some mail apps, such as Apple Mail with privacy
 - Clean inactive addresses
 - Make unsubscribing easy
 
+## More from class
+
+### Six qualities of a good email
+
+| Quality | Meaning |
+|---|---|
+| Timely | Sent when the reader is likely to care |
+| Relevant | Matches the group |
+| Valuable | Gives information, a discount or help |
+| Actionable | Ends with a clear CTA |
+| Personal | From a real name, such as "Maria from Tony's Pizza" |
+| Readable | Works on mobile and with images turned off |
+
+### The 3i principles
+
+| Principle | Meaning |
+|---|---|
+| Initiate | Start from the customer and what they need |
+| Iterate | Measure each send and improve the next |
+| Integrate | Connect email with other marketing |
+
+### The four-stage process
+
+~~~mermaid
+flowchart LR
+    A["1. Data: collect, segment, manage"] --> B["2. Design: layout, copy, images"] --> C["3. Delivery: ESP and schedule"] --> D["4. Discovery: reports, split tests"]
+    D --> A
+~~~
+
+An **ESP** (Email Service Provider) sends bulk email and gives reports. Example: Mailchimp.
+
+### Five ways to avoid spam
+
+1. **Avoid filter triggers:** too many images, too many capitals, attachments, suspicious words
+2. **Keep the list active:** email people who engaged in the last 12 months
+3. **Stay relevant:** write about things they showed interest in
+4. **Show who you are:** use a real name and a reply address, not "noreply"
+5. **Never buy or share lists**
+
+Words that can hurt a subject line: "Free", "% off", "Reminder", "Fwd:", and big claims such as "perfect". One such word does not always send an email to spam, but use them with care.
+
+The 12-month limit is the rule taught in class. Real laws differ by country, so check the local rule.
+
+### Collecting subscribers
+
+| Offline | Online |
+|---|---|
+| Cards, flyers, QR codes | Website form with an offer |
+| Events and fairs | Social media link or contest |
+| Asking in the shop | Pop-up or live chat during buying |
+
+A good form is **not intrusive** and asks only for what is needed. Example from class: Okabashi, a shoe brand, showed its pop-up only after a visitor had looked around, and got about 3 sign-ups per 100 visitors.
+
+### More segmentation bases
+
+| Base | Example |
+|---|---|
+| Geography | Offer only for Dhaka |
+| Relationship | New reader or long-time fan |
+| Customer lifecycle | Considering, buying, using, loyal |
+| Dynamic | Changes with behavior and purchases |
+
+### Managing the data
+
+- Clean old and wrong addresses
+- Update segments regularly
+- Prefer quality to quantity
+
+### Email design
+
+| Element | Tip |
+|---|---|
+| Layout | Put the most important part at the top ("above the fold") |
+| Color | Match the brand mood |
+| Typography | One or two fonts |
+| Animation | A small GIF. Many email apps do not play video |
+
+An **email client** is the app used to read email, such as Outlook or Thunderbird. Each one shows a design differently, so test before sending.
+
+Interactive ideas: live content, a short poll, a small menu.
+
+### Metrics: class version
+
+| Metric | Formula |
+|---|---|
+| Delivery rate | Delivered / Sent x 100 |
+| List growth rate | (New - Lost) / Total subscribers x 100 |
+| CTR in class | Clicks / **Opened** x 100 |
+
+The class example divides clicks by opened emails. Many tools call that **CTOR** and divide CTR by delivered emails. Say which one you use.
+
 ## Interview questions
 
 **1. Why is email still important?**
@@ -129,3 +220,15 @@ CTR uses delivered emails. CTOR uses opened emails, so it judges the content ins
 **4. How would you reduce unsubscribes?**
 
 Segment the list, send less often, and let people choose the topics they want.
+
+**5. What are the four stages of email marketing?**
+
+Data, Design, Delivery and Discovery.
+
+**6. What are the 3i principles?**
+
+Initiate, Iterate and Integrate.
+
+**7. Why avoid a "noreply" address?**
+
+It looks impersonal, and readers cannot reply or ask to opt out.
