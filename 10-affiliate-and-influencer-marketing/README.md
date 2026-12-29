@@ -2,6 +2,14 @@
 
 [Back to main page](../README.md)
 
+## Quick recap
+
+- Affiliate = paid for results. Influencer = usually paid a fee for reach and trust.
+- Four players: merchant, affiliate, network, customer.
+- Commission = price x rate.
+- EPC = commission / clicks x 100.
+- Involved affiliates are trusted most because they use the product.
+
 ## Affiliate marketing
 
 A partner promotes your product and earns a commission for each result.
@@ -174,6 +182,81 @@ This class ROI looks very high because it leaves out the cost of the product. Re
 - Write clear rules on what they may say
 - Require disclosure of affiliate links
 - Watch for strange clicks and remove bad partners
+
+## Practice problems
+
+Try each one first. Then open the answer.
+
+### Problem 1: Commission practice
+
+1. A course costs $200 with 25% commission. Find the commission per sale, and for 15 sales.
+2. An affiliate sends 4,500 clicks and gets 90 sales. Find the conversion rate. How many sales would 9,000 clicks bring at the same rate?
+
+<details>
+<summary><b>Show answer</b></summary>
+
+1. 200 x 25% = **$50** per sale. 15 x 50 = **$750**.
+2. 90 / 4,500 x 100 = **2%**. 9,000 x 2% = **180 sales**.
+
+</details>
+
+### Problem 2: GreenLeaf case
+
+GreenLeaf sells home products. 10 affiliates bring 8,500 clicks and 170 sales. The average order is $60 and commission is 12%. Find everything you can.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Item | Calculation | Answer |
+|---|---|---|
+| Conversion rate | 170 / 8,500 x 100 | 2% |
+| Commission per sale | 60 x 12% | $7.20 |
+| Total commission | 170 x 7.20 | $1,224 |
+| Revenue | 170 x 60 | $10,200 |
+| EPC | 1,224 / 8,500 x 100 | $14.40 per 100 clicks |
+| Merchant ROI | (10,200 - 1,224) / 1,224 x 100 | 733.3% |
+
+Remember that product cost is not included, so the real profit is lower.
+
+</details>
+
+### Problem 3: Quick math
+
+1. A $45 product pays 20%. Commission?
+2. 3,000 clicks, 90 sales. Conversion rate?
+3. Total commission is $540 for those clicks. EPC?
+4. Revenue $12,000, commissions $1,800. Merchant ROI?
+
+<details>
+<summary><b>Show answer</b></summary>
+
+1. 45 x 20% = **$9**
+2. 90 / 3,000 x 100 = **3%**
+3. 540 / 3,000 x 100 = **$18 per 100 clicks**
+4. (12,000 - 1,800) / 1,800 x 100 = **566.7%**
+
+</details>
+
+### Problem 4: Affiliate proposal
+
+FitLife, an online fitness platform for students and young professionals, wants an affiliate partner. Choose one type and explain.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Part | Proposal |
+|---|---|
+| Affiliate type | Involved affiliate: a fitness blogger or YouTuber who uses FitLife |
+| Approach | A 30-day "I tried FitLife" video series with a tracking link and code |
+| Payment | 15% for each paid membership |
+| Rule | Must say clearly that the link is an affiliate link |
+
+**Two reasons**
+
+1. **Trust:** followers see real use, so they believe it.
+2. **Low risk:** FitLife pays only when someone joins.
+
+</details>
 
 ## Interview questions
 
