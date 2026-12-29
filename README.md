@@ -38,12 +38,36 @@ Email: sumitalam@bubt.edu.bd
 | 13 | [Case Study and Future Trends](13-case-study-and-future-trends/README.md) |
 | 14 | [Final Review: formulas and quick revision](14-final-review/README.md) |
 
+## Practice problems
+
+Each week has solved problems. The answers are hidden, so you can try first.
+
+| Week | Problems |
+|---|---|
+| [02](02-digital-marketing-fundamentals/README.md#practice-problems) | AIDA mistakes, STP |
+| [03](03-objectives-kpis-and-analytics/README.md#practice-problems) | CTR, CPC, CPA, ROI, comparing platforms, ethics |
+| [04](04-website-optimization-and-seo/README.md#practice-problems) | Restaurant SEO, website types, CRO |
+| [05](05-keyword-research-and-sem/README.md#practice-problems) | White hat vs black hat, choosing keywords |
+| [06](06-social-media-marketing/README.md#practice-problems) | Platform strategy |
+| [07](07-paid-social-and-attribution/README.md#practice-problems) | Attribution, ad plan |
+| [08](08-email-marketing/README.md#practice-problems) | Seven email metrics, fixing a campaign, writing an email |
+| [09](09-content-marketing/README.md#practice-problems) | Content calendar, 3-day campaign |
+| [10](10-affiliate-and-influencer-marketing/README.md#practice-problems) | Commission, EPC, ROI |
+| [11](11-ecommerce-and-digital-business-models/README.md#practice-problems) | BrewBox and 7S |
+| [12](12-data-analytics-and-performance/README.md#practice-problems) | SWOT strategies, funnel, SOSTAC |
+
 ## How to use these notes
 
-- **Learning a topic:** open the week and read from the top.
-- **Before an interview:** start with [Week 14](14-final-review/README.md), then read the interview questions at the end of each week.
+| Free time | What to do |
+|---|---|
+| 5 minutes | Read the Quick recap of one week |
+| 15 minutes | Recap + 1 practice problem |
+| 30 minutes | Read one full week |
+| Before an interview | [Week 14](14-final-review/README.md), then the interview questions of each week |
 
-The notes follow the course syllabus and the topics covered in the class slides. They are written in simple words. Most examples and numbers are made for practice.
+Try to answer before you look. It helps you remember better than reading again.
+
+The notes follow the course syllabus and the topics and exercises from the class slides. They are written in simple words. Sample answers are one possible answer, not the only correct one.
 
 ## Author
 
