@@ -2,6 +2,14 @@
 
 [Back to main page](../README.md)
 
+## Quick recap
+
+- Digital marketing = promoting through digital channels, with results you can measure.
+- Main channels: SEO, SEM, social media, email, content, affiliate.
+- Digital is targeted, fast and measurable. Traditional is good for mass reach and local trust.
+- Owned = you control. Earned = others give. Paid = you buy.
+- Funnel: many people see, fewer get interested, few buy.
+
 ## What is digital marketing?
 
 Digital marketing means promoting products or services through digital channels, such as websites, search engines, social media and email.
