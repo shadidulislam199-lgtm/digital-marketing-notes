@@ -44,6 +44,7 @@ Each week has solved problems. The answers are hidden, so you can try first.
 
 | Week | Problems |
 |---|---|
+| [01](01-introduction-to-digital-marketing/README.md#group-work-and-discussion) | Brand audit (group work) |
 | [02](02-digital-marketing-fundamentals/README.md#practice-problems) | AIDA mistakes, STP |
 | [03](03-objectives-kpis-and-analytics/README.md#practice-problems) | CTR, CPC, CPA, ROI, comparing platforms, ethics |
 | [04](04-website-optimization-and-seo/README.md#practice-problems) | Restaurant SEO, website types, CRO |
@@ -52,7 +53,7 @@ Each week has solved problems. The answers are hidden, so you can try first.
 | [07](07-paid-social-and-attribution/README.md#practice-problems) | Attribution, ad plan |
 | [08](08-email-marketing/README.md#practice-problems) | Seven email metrics, fixing a campaign, writing an email |
 | [09](09-content-marketing/README.md#practice-problems) | Content calendar, 3-day campaign |
-| [10](10-affiliate-and-influencer-marketing/README.md#practice-problems) | Commission, EPC, ROI |
+| [10](10-affiliate-and-influencer-marketing/README.md#practice-problems) | Commission, EPC, ROI, designing an affiliate program |
 | [11](11-ecommerce-and-digital-business-models/README.md#practice-problems) | BrewBox and 7S |
 | [12](12-data-analytics-and-performance/README.md#practice-problems) | SWOT strategies, funnel, SOSTAC |
 
@@ -68,6 +69,18 @@ Each week has solved problems. The answers are hidden, so you can try first.
 Try to answer before you look. It helps you remember better than reading again.
 
 The notes follow the course syllabus and the topics and exercises from the class slides. They are written in simple words. Sample answers are one possible answer, not the only correct one.
+
+## Presentations
+
+Presentation guides arranged by topic, each with a slide plan, a real example and likely questions.
+
+| Topic | Example used |
+|---|---|
+| [Company case study](15-presentations/README.md#1-company-case-study) | Checklist for any company |
+| [AIDA in a real ad](15-presentations/README.md#2-aida-in-a-real-ad) | Share a Coke |
+| [Social media campaign](15-presentations/README.md#3-social-media-campaign) | Duolingo on TikTok |
+| [Content marketing campaign](15-presentations/README.md#4-content-marketing-campaign) | Red Bull Stratos |
+| [SWOT of a real case](15-presentations/README.md#5-swot-of-a-real-case) | bKash |
 
 ## Author
 
