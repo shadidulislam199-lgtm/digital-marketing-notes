@@ -94,6 +94,87 @@ Example: an influencer costs 30,000 Tk. The coupon brings 120 sales with 400 Tk 
 - Profit = 120 x 400 = 48,000 Tk
 - ROI = (48,000 - 30,000) / 30,000 x 100 = **60%**
 
+## More from class
+
+### Short history
+
+| Year | Event |
+|---|---|
+| 1994 | William J. Tobin's PC Flowers & Gifts runs an early web affiliate program |
+| 1996 | Amazon Associates starts |
+| 2000s | Affiliate networks grow |
+| Today | Bloggers and influencers earn from affiliate links |
+
+It is called **pay-for-performance**: the merchant pays only for a result.
+
+### What each player does
+
+| Player | Tasks |
+|---|---|
+| Merchant (advertiser) | Sets commission, gives banners and links, delivers the order |
+| Affiliate (publisher) | Brings visitors from a blog, page or channel |
+| Network | Tracks clicks, reports, and pays affiliates |
+| Customer | Buys. Without a sale or lead there is no commission |
+
+Well-known programs: Amazon Associates, CJ Affiliate, Rakuten Advertising, ShareASale (part of Awin).
+
+### Three types of affiliate
+
+| Type | Connection to the product | Trust |
+|---|---|---|
+| Unattached | None, only runs ads | Low |
+| Related | Knows the topic but does not use the product | Medium |
+| Involved | Uses and recommends it | High |
+
+### Types of affiliate site
+
+| Type | Idea |
+|---|---|
+| Shopping | Many brands in one place |
+| Coupon or deal | Discounts |
+| Comparison | Prices side by side |
+| Loyalty or rewards | Gives part of the commission back to the buyer |
+| Content | People come to read or watch |
+| Blog or forum | Reviews with links |
+
+### The math
+
+| Name | Formula |
+|---|---|
+| Commission | Sale price x Commission rate |
+| Conversion rate | Sales / Clicks x 100 |
+| EPC (per 100 clicks) | Total commission / Total clicks x 100 |
+| Merchant ROI | (Revenue - Commission) / Commission x 100 |
+
+Example: a bag costs 1,500 Tk, the commission is 10%, and 2,500 clicks bring 50 sales.
+
+| Step | Calculation | Result |
+|---|---|---|
+| Commission per sale | 1,500 x 10% | 150 Tk |
+| Total commission | 50 x 150 | 7,500 Tk |
+| Conversion rate | 50 / 2,500 x 100 | 2% |
+| EPC | 7,500 / 2,500 x 100 | 300 Tk per 100 clicks |
+| Revenue | 50 x 1,500 | 75,000 Tk |
+| Merchant ROI | (75,000 - 7,500) / 7,500 x 100 | 900% |
+
+This class ROI looks very high because it leaves out the cost of the product. Real profit is lower.
+
+**Why EPC matters:** an offer with a lower commission rate can still earn more per click if it converts better.
+
+### Advantages and disadvantages
+
+| Side | Advantages | Disadvantages |
+|---|---|---|
+| Merchant | Pays for results, reaches niche audiences, gains visibility | Hard to control, false claims, brand damage |
+| Affiliate | Low start cost, no stock, flexible work | High competition, no control of price, income not certain |
+
+### Protecting the brand
+
+- Check affiliates before accepting them
+- Write clear rules on what they may say
+- Require disclosure of affiliate links
+- Watch for strange clicks and remove bad partners
+
 ## Interview questions
 
 **1. How does affiliate marketing work?**
@@ -111,3 +192,15 @@ Use unique links and coupon codes, then compare profit with cost.
 **4. What is a cookie window?**
 
 The period after a click in which a sale still earns the affiliate a commission.
+
+**5. What is EPC?**
+
+Earnings per click, often shown per 100 clicks. It lets affiliates compare offers fairly.
+
+**6. Which type of affiliate is most trusted?**
+
+The involved affiliate, because they really use the product.
+
+**7. What is the main risk for a merchant?**
+
+Bad affiliates who make false claims or send fake traffic. Vetting and clear rules reduce it.
