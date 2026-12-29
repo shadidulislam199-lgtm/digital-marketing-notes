@@ -32,8 +32,15 @@ flowchart LR
 | AOV | Revenue / Orders |
 | CAC | Sales and marketing cost / New customers |
 | CLV | AOV x Orders per year x Years |
+| Churn rate | Users who left / Total users x 100 |
+| Commission | Sale price x Commission rate |
+| EPC (per 100 clicks) | Total commission / Total clicks x 100 |
+| Delivery rate | Delivered / Sent x 100 |
+| NPS | % promoters - % detractors |
 
 In the ROI formula, "Profit" means profit before taking away the campaign cost.
+
+The class slides use a simpler form: **ROI = (Revenue - Cost) / Cost x 100**. Use it when product cost is not given.
 
 ## Models to remember
 
@@ -44,6 +51,13 @@ In the ROI formula, "Profit" means profit before taking away the campaign cost.
 | STP | Segmentation, Targeting, Positioning |
 | Buyer's journey | Awareness, Consideration, Decision |
 | Media | Owned, Earned, Paid |
+| SOSTAC | Situation, Objectives, Strategy, Tactics, Actions, Control |
+| 5 Ss | Sell, Serve, Speak, Save, Sizzle |
+| RACE | Reach, Act, Convert, Engage |
+| 3 Ms | Men, Money, Minutes |
+| 3i (email) | Initiate, Iterate, Integrate |
+| Email process | Data, Design, Delivery, Discovery |
+| SEO types | On-page, Off-page, Technical, Local |
 
 ## Common differences
 
@@ -59,6 +73,11 @@ In the ROI formula, "Profit" means profit before taking away the campaign cost.
 | Upsell vs cross-sell | Better version vs related item |
 | First-click vs last-click | Credit to the start vs credit to the end |
 | White hat vs black hat | Follows rules vs breaks rules |
+| Strategy vs tactics | Long-term direction vs short-term steps |
+| Intranet vs extranet | Employees only vs chosen partners too |
+| CapEx vs OpEx | Long-term purchase vs running cost |
+| Bounce vs exit | Left after one page vs last page of a visit |
+| Organic vs paid reach | Seen naturally vs shown for money |
 
 ## Problem and first check
 
