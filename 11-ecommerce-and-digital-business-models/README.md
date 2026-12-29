@@ -2,6 +2,14 @@
 
 [Back to main page](../README.md)
 
+## Quick recap
+
+- Own store = control. Marketplace = ready traffic.
+- CLV should be higher than CAC.
+- Buy-side = suppliers. In-side = employees. Sell-side = customers.
+- 7S: Strategy, Structure, Systems are hard. Shared values, Style, Staff, Skills are soft.
+- People resist change because of self-interest, low trust, different views and fear of change.
+
 ## Business models
 
 | Model | Meaning | Example |
@@ -224,6 +232,141 @@ Automation can handle PPC bidding, ad creative, web content and marketing messag
 | Botnets, viruses | Virus scanning, updates |
 | Data or idea theft | Access control, audit trails, contracts |
 | Data loss | Regular backup |
+
+### The 7S framework
+
+A tool for checking if a company is ready for digital change. All seven parts must support each other. It comes from Waterman, Peters and Phillips (McKinsey, 1980).
+
+~~~mermaid
+flowchart TD
+    V["Shared values"] --- A["Strategy"]
+    V --- B["Structure"]
+    V --- C["Systems"]
+    V --- D["Style"]
+    V --- E["Staff"]
+    V --- F["Skills"]
+~~~
+
+| Element | Type | Simple question |
+|---|---|---|
+| Strategy | Hard | What is our plan and target? |
+| Structure | Hard | Who decides, and who reports to whom? |
+| Systems | Hard | What tools and processes do we use? |
+| Shared values | Soft | What do we believe in? |
+| Style | Soft | How do leaders behave? |
+| Staff | Soft | Do we have enough of the right people? |
+| Skills | Soft | What can our people do? |
+
+Hard parts are easier to write down and change. Soft parts are about people and culture, so they take longer.
+
+### Digital transformation: what helps and what blocks
+
+| Helps | Blocks |
+|---|---|
+| Studying how customers behave online | Leaders who do not understand digital |
+| A culture that accepts new ideas | Departments that do not share |
+| Finding new touch points | No resources for digital |
+| Leaders who support the change | Too much data and no insight |
+
+### Five capability levels
+
+| Level | What it looks like |
+|---|---|
+| 1. Initial | No strategy, no KPIs |
+| 2. Managed | Some priorities, volume-based KPIs |
+| 3. Defined | Clear strategy, quality-based KPIs |
+| 4. Quantified | Goals linked to business value |
+| 5. Optimized | Always testing and improving |
+
+### What decides if change succeeds
+
+- **Change levers:** business model, processes, structure and culture, technology
+- **Success factors:** leaders' commitment, project management, hiring and keeping good staff, employee ownership
+
+## Practice problems
+
+Try each one first. Then open the answer.
+
+### Problem 1: BrewBox and the 7S framework
+
+BrewBox is a coffee chain with 12 outlets in Dhaka. Its digital marketing has these problems:
+
+1. It wants to be "the most loved coffee brand online" but has no targets
+2. One person knows ads and analytics, nobody can edit video, no training
+3. The owner must approve every campaign, so posts are late
+4. No system for customer data or results
+5. It promises premium coffee, but posts mostly discounts
+6. The owner rejects new ideas
+7. Each outlet runs its own social pages with no common plan
+8. Staff are criticized for weak posts, so they avoid trying
+9. Only three marketing staff for 12 outlets
+10. Nobody is responsible for replying to comments
+
+Match each to a 7S element, choose the two biggest obstacles, and suggest actions.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+**Task 1: Matching**
+
+| No. | Element | Type | Reason |
+|---|---|---|---|
+| 1 | Strategy | Hard | No clear target |
+| 2 | Skills | Soft | Missing abilities |
+| 3 | Structure | Hard | All decisions at the top |
+| 4 | Systems | Hard | No data tools |
+| 5 | Shared values | Soft | Promise and action do not match |
+| 6 | Style | Soft | Leader avoids new ideas |
+| 7 | Structure | Hard | Outlets are not coordinated |
+| 8 | Style | Soft | Blame culture |
+| 9 | Staff | Soft | Too few people |
+| 10 | Structure | Hard | No one has the role |
+
+Some answers can differ. Problem 7 can be Strategy (no common plan) and problem 10 can be Staff. A clear reason is what matters.
+
+**Task 2: Two biggest obstacles**
+
+- **Strategy:** without targets, nobody knows what to post, buy or measure.
+- **Style:** the owner controls everything and staff fear mistakes, so even good plans will not move.
+
+**Task 3: Actions and effects**
+
+| Element | Action | Also improves |
+|---|---|---|
+| Strategy | Set one SMART goal, such as 20% more online orders in 6 months, with 3 KPIs | **Systems** (know what to track), **Structure** (one shared plan for all outlets) |
+| Style | Let the team publish within agreed rules, and hold a monthly "what we learned" meeting without blame | **Skills** (people practice), **Staff** (people stay motivated) |
+
+</details>
+
+### Problem 2: A 7S proposal for FitLife
+
+FitLife is an online fitness platform. Its posts have no plan, there is no email campaign, and more digital systems are needed. Suggest changes in three elements.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Element | Change | How it helps growth |
+|---|---|---|
+| Strategy | One plan with a goal: 500 new members in 3 months | All channels work toward the same result |
+| Systems | Use a CRM and an email tool | Member data in one place, automatic follow-up |
+| Skills | Train staff in short video, email and analytics | Better content and decisions from data |
+
+</details>
+
+### Problem 3: Buy-side, in-side or sell-side?
+
+(a) Staff request leave on an internal site. (b) A shop orders stock from a supplier online. (c) A customer tracks an order.
+
+<details>
+<summary><b>Show answer</b></summary>
+
+| Case | Side |
+|---|---|
+| Leave request | In-side (intranet) |
+| Ordering stock | Buy-side (extranet) |
+| Order tracking | Sell-side |
+
+</details>
 
 ## Interview questions
 
