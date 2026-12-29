@@ -33,6 +33,7 @@ flowchart LR
 | CAC | Sales and marketing cost / New customers |
 | CLV | AOV x Orders per year x Years |
 | Churn rate | Users who left / Total users x 100 |
+| List growth rate | (New - Lost) / Total subscribers x 100 |
 | Commission | Sale price x Commission rate |
 | EPC (per 100 clicks) | Total commission / Total clicks x 100 |
 | Delivery rate | Delivered / Sent x 100 |
@@ -53,6 +54,9 @@ The class slides use a simpler form: **ROI = (Revenue - Cost) / Cost x 100**. Us
 | Media | Owned, Earned, Paid |
 | SOSTAC | Situation, Objectives, Strategy, Tactics, Actions, Control |
 | 5 Ss | Sell, Serve, Speak, Save, Sizzle |
+| SWOT | Strengths, Weaknesses, Opportunities, Threats |
+| TOWS | SO attack, ST defend, WO improve, WT protect |
+| 7S | Strategy, Structure, Systems (hard), Shared values, Style, Staff, Skills (soft) |
 | RACE | Reach, Act, Convert, Engage |
 | 3 Ms | Men, Money, Minutes |
 | 3i (email) | Initiate, Iterate, Integrate |
@@ -76,6 +80,7 @@ The class slides use a simpler form: **ROI = (Revenue - Cost) / Cost x 100**. Us
 | Strategy vs tactics | Long-term direction vs short-term steps |
 | Intranet vs extranet | Employees only vs chosen partners too |
 | CapEx vs OpEx | Long-term purchase vs running cost |
+| Hard vs soft elements (7S) | Plans, structure, tools vs people and culture |
 | Bounce vs exit | Left after one page vs last page of a visit |
 | Organic vs paid reach | Seen naturally vs shown for money |
 
@@ -111,6 +116,43 @@ Fix conversion first if traffic is already reasonable, because more traffic to a
 **5. How do you keep learning?**
 
 Follow official platform updates, run small tests and write down the results.
+
+## 30 quick questions
+
+Cover the answer column and test yourself.
+
+| Question | Answer |
+|---|---|
+| What does CTR measure? | How attractive the ad is |
+| 500 clicks from 10,000 impressions: CTR? | 5% |
+| Cost 2,000 Tk, 400 clicks: CPC? | 5 Tk |
+| 20 sales from 1,000 visitors: conversion rate? | 2% |
+| Cost 5,000, revenue 20,000: ROI (class formula)? | 300% |
+| 60 buyers from 200 carts: abandonment? | 70% |
+| 40 sales at 50 Tk commission: total? | 2,000 Tk |
+| First stage of the buyer's journey? | Awareness |
+| What does the D in AIDA mean? | Desire |
+| What does the P in STP mean? | Positioning |
+| What does the A in SMART mean? | Achievable |
+| Which SEO type helps with Google Maps? | Local |
+| A sitemap belongs to which SEO type? | Technical |
+| Backlinks belong to which SEO type? | Off-page |
+| "buy shoes online" has which intent? | Transactional |
+| Showing bots a different page is called? | Cloaking |
+| Best platform for B2B? | LinkedIn |
+| CPM is best for which goal? | Awareness |
+| Ads to past visitors are called? | Retargeting |
+| Which model credits the final step? | Last-click |
+| Permanent email failure is called? | Hard bounce |
+| Four email stages? | Data, Design, Delivery, Discovery |
+| Content that stays useful for years? | Evergreen |
+| Most trusted type of affiliate? | Involved |
+| Site for employees only? | Intranet |
+| Three hard elements of 7S? | Strategy, Structure, Systems |
+| What does the C in SOSTAC mean? | Control |
+| Strength + Threat strategy? | ST: defend |
+| What does RACE mean? | Reach, Act, Convert, Engage |
+| Long-term direction or short-term step: tactics? | Short-term step |
 
 ## Self-check
 
